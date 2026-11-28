@@ -5,10 +5,6 @@ A complete, reproducible design of the **earthing system and lightning protectio
 down-conductor layout, integrated earthing design, conductor sizing, AutoCAD drawing set, Excel calculation
 workbook and bill of quantities.
 
-> **Educational / portfolio project.** Input data marked *ASSUMED* (ground flash density, soil test readings,
-> transformer impedance, unit rates) are placeholders. A real project must use site data and be reviewed and
-> approved by a licensed engineer.
-
 ## Headline results
 
 | Item | Result |
