@@ -1,0 +1,120 @@
+{
+  "building": {
+    "L": 20.0,
+    "W": 15.0,
+    "H_roof_with_parapet": 37.0,
+    "H_roof": 36.0,
+    "floors": "Stilt + G+10"
+  },
+  "risk": {
+    "Ad_m2": 46777.56308487984,
+    "Nd_per_year": 0.11694390771219959,
+    "C": 1.0,
+    "Nc_per_year": 0.0055,
+    "required_efficiency": 0.9529689052846124,
+    "LPL": "I"
+  },
+  "lps": {
+    "LPL_used": "I",
+    "efficiency": 0.98,
+    "sphere_r": 20,
+    "mesh": 5,
+    "dc_spacing": 10,
+    "min_down_conductors": 7,
+    "down_conductors_provided": 8,
+    "max_dc_spacing_m": 10.0,
+    "roof_mesh_m": [
+      5.0,
+      5.0
+    ],
+    "side_flash_exposed_above_m": 20.0
+  },
+  "soil": {
+    "rho_mean": 91.86016919096555,
+    "rho_design": 114.82521148870694
+  },
+  "earth": {
+    "R_single_pit": 31.51698034960263,
+    "R_pit_group": 2.6264150291335526,
+    "R_ring": 3.5063971803136176,
+    "R_raft": 2.775764136698021,
+    "R_total": 0.9744676678649842,
+    "R_lightning_only": 2.1027549580913467,
+    "target_electrical": 1.0,
+    "target_lightning": 10.0,
+    "min_pits_for_target": 15,
+    "ring_mean_radius_m": 10.910907269000948
+  },
+  "ng_sensitivity": [
+    {
+      "Ng": 2,
+      "Nd": 0.04677756308487984,
+      "E": 0.8824222632115312,
+      "LPL": "III"
+    },
+    {
+      "Ng": 3,
+      "Nd": 0.07016634462731976,
+      "E": 0.9216148421410207,
+      "LPL": "II"
+    },
+    {
+      "Ng": 5,
+      "Nd": 0.11694390771219959,
+      "E": 0.9529689052846124,
+      "LPL": "I"
+    },
+    {
+      "Ng": 7,
+      "Nd": 0.16372147079707944,
+      "E": 0.9664063609175804,
+      "LPL": "I"
+    },
+    {
+      "Ng": 10,
+      "Nd": 0.23388781542439918,
+      "E": 0.9764844526423062,
+      "LPL": "I"
+    }
+  ],
+  "sensitivity": [
+    {
+      "rho": 50,
+      "R_total": 0.4243265286564802
+    },
+    {
+      "rho": 75,
+      "R_total": 0.6364897929847203
+    },
+    {
+      "rho": 100,
+      "R_total": 0.8486530573129604
+    },
+    {
+      "rho": 150,
+      "R_total": 1.2729795859694406
+    },
+    {
+      "rho": 200,
+      "R_total": 1.6973061146259207
+    },
+    {
+      "rho": 300,
+      "R_total": 2.545959171938881
+    }
+  ],
+  "conductors": {
+    "fault_kA": 27.824109358536184,
+    "S_GI_mm2": 347.8013669817023,
+    "S_Cu_mm2": 174.99439848135967,
+    "GI_strip": [
+      50,
+      8
+    ],
+    "Cu_strip": [
+      40,
+      5
+    ]
+  },
+  "boq_total_inr": 513880.0
+}
